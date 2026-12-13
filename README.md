@@ -58,7 +58,7 @@ Les résultats présentés concernent l'ensemble du projet fil rouge, et non uni
 
 Ouvrir `index.html` dans un navigateur. Le portfolio est un site statique : aucun backend ni base de données ne sont nécessaires.
 
-Le code des scénarios automatisés est disponible dans le [dépôt ParaBank Testing Project](https://github.com/abdoubadev/parabank_project).
+Le code des scénarios automatisés est disponible dans le [dépôt ParaBank Testing Project](https://github.com/abdoubadev/parabank_project). Retrouvez également un exemple de tests unitaires Python sur le [client financier](https://github.com/abdoubadev/client-financier-python).
 
 ## Auteur
 
